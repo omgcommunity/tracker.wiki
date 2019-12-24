@@ -36,3 +36,24 @@ Requires Node >= 8.11.3 < 13.0.0
 ```
 npm install @omisego/omg-js
 ```
+
+#### Browser
+Copy the `dist/omg.js` file into your project and include it.
+```
+<script type="text/javascript" src="omg.js"></script>
+```
+
+## API Documentation
+
+[Documentation for omg-js ](http://omisego.github.io/omg-js)
+
+## Design Documentation
+
+[How to sign a transaction](/integration-docs/signing-methods.md)
+
+## Examples
+
+#### Prerequisites
+
+Both Alice's and Bob's Ethereum accounts need to have some ETH in them. The ETH is used for gas costs on the rootchain, fees on the childchain and the actual ETH transferred from Alice to Bob.
+If you want to run the ERC20 examples, at least Alice's account will need an ERC20 balance to be able to deposit and transact on the childchain.
