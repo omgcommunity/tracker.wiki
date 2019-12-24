@@ -9,3 +9,14 @@ This is a Javascript library that allows you to interact with OmiseGo's MoreVP i
 2. Transact on the Child chain.
 3. Exit from the Child chain back to the Root chain.
 4. Challenge an invalid exit.
+
+## Compatibility
+
+This library is currently compatible with version 0.3 of the OMG Network.
+Below you can find a compatibility table of `omg-js` with `elixir-omg` and `plasma-contracts` SHAs
+
+| Version | elixir-omg | plasma-contracts |
+| --- | --- | --- |
+| 3.0.0-alpha.13 (current) | 40f899b | 835d10c |
+| 3.0.0-alpha.12 | 02e67bf | a7e8503 |
+| 3.0.0-alpha.6 | 70e9a68 | 1608296 |
