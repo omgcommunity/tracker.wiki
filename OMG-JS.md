@@ -20,3 +20,13 @@ Below you can find a compatibility table of `omg-js` with `elixir-omg` and `plas
 | 3.0.0-alpha.13 (current) | 40f899b | 835d10c |
 | 3.0.0-alpha.12 | 02e67bf | a7e8503 |
 | 3.0.0-alpha.6 | 70e9a68 | 1608296 |
+
+## Getting Started
+
+The project is organized into 3 submodules:
+
+1. @omisego/omg-js-rootchain
+2. @omisego/omg-js-childchain
+3. @omisego/omg-js-util
+
+You can use any of them separately, or all at once by importing the parent `@omisego/omg-js` package
