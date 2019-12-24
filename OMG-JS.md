@@ -40,7 +40,7 @@ npm install @omisego/omg-js
 #### Browser
 Copy the `dist/omg.js` file into your project and include it.
 ```
-<script type="text/javascript" src="omg.js"></script>
+script type="text/javascript" src="omg.js"
 ```
 
 ## API Documentation
