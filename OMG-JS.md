@@ -30,3 +30,9 @@ The project is organized into 3 submodules:
 3. @omisego/omg-js-util
 
 You can use any of them separately, or all at once by importing the parent `@omisego/omg-js` package
+
+#### Node
+Requires Node >= 8.11.3 < 13.0.0
+```
+npm install @omisego/omg-js
+```
